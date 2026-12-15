@@ -2,7 +2,7 @@
 
 ## What This Is
 
-Public free skill library for Claude Code and Claude.ai. Taster menu for the paid [solopreneur-skills](https://github.com/molly-diversifiedfun/solopreneur-skills) collection. The skill table in `README.md` is the catalog (thinking, writing, career, learning, shipping, audit, meetings, Claude Code power-user).
+Public free skill library for Claude Code and Claude.ai. Taster menu for the paid [marketing-os](https://github.com/molly-diversifiedfun/marketing-os) collection. The skill table in `README.md` is the catalog (thinking, writing, career, learning, shipping, audit, meetings, Claude Code power-user).
 
 ## Skill Structure
 
@@ -40,4 +40,4 @@ Skills are research-first, not vibes-first:
 
 ## Paid Collection
 
-The marketing/shipping skills here are samples from [solopreneur-skills](https://github.com/molly-diversifiedfun/solopreneur-skills), which covers ATTRACT, CONVERT, DELIVER & GROW plus a skill-router meta-skill.
+The marketing/shipping skills here are samples from [marketing-os](https://github.com/molly-diversifiedfun/marketing-os), which covers ATTRACT, CONVERT, DELIVER & GROW plus a skill-router meta-skill.
